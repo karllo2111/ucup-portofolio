@@ -1,0 +1,326 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #222;
+    color: white;
+    background-image: linear-gradient(to right, #222, #222, #b74b4b);
+    overflow-x: hidden; /* Mencegah scroll horizontal liar */
+}
+
+/* --- HEADER --- */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    box-sizing: border-box;
+    z-index: 1000;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.logo a {
+    display: inline-block;
+    font-size: 1.3rem;
+    color: #b74b4b;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.logo a:hover {
+    transform: scale(1.1);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #b74b4b;
+}
+
+/* --- HOME SECTION --- */
+.home {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    min-height: 100vh;
+    padding: 120px 5% 60px 5%;
+    box-sizing: border-box;
+}
+
+.home-content {
+    flex: 1 1 400px;
+    max-width: 550px;
+    font-size: 20px;
+}
+
+.home-img {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.home-img img {
+    max-width: 50%;
+    height: auto;
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.home-img img:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #b74b4b;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.btn:hover {
+    background-color: pink;
+    color: #222;
+}
+
+/* --- ANIMATION TEXT --- */
+.animated {
+    display: inline-block;
+    position: relative;
+    color: #b74b4b;
+}
+
+.animated::after {
+    content: "Web Developer";
+    animation: wordChangeText 4s steps(1) infinite;
+}
+
+@keyframes wordChangeText {
+    0%, 100% { content: "Web Developer"; }
+    25% { content: "Designer"; }
+    50% { content: "Programmer"; }
+    75% { content: "Freelancer"; }
+}
+
+/* --- SERVICE SECTION --- */
+.service {
+    padding: 60px 5%;
+    box-sizing: border-box;
+}
+
+.service-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.service-item {
+    flex: 1 1 300px;
+    max-width: 380px;
+    background-color: #222;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+}
+
+.service h2 {
+    font-size: 1.8rem;
+    color: #b74b4b;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.service h2:hover {
+    transform: scale(1.05);
+}
+
+/* --- SKILLS SECTION --- */
+.skills {
+    padding: 60px 5%;
+    box-sizing: border-box;
+}
+
+.skills-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #222;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+    flex: 1 1 250px;
+    max-width: 320px;
+}
+
+.skill-item img {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    transition: transform 0.3s ease;
+}
+
+.skill-item img:hover {
+    transform: scale(1.1);
+}
+
+.skill-text {
+    color: #b74b4b;
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+/* --- EXPERIENCE SECTION --- */
+.experience {
+    padding: 60px 5%;
+    box-sizing: border-box;
+}
+
+.experience-content {
+    display: flex;
+    flex-wrap: wrap; /* Membuat item membungkus ke bawah saat layar mengecil */
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    /* Animasi geser / infinite scroll sudah DIHAPUS sesuai permintaan */
+}
+
+.experience-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+    flex: 1 1 320px;
+    max-width: 400px;
+}
+
+.experience-item h2 {
+    color: #b74b4b;
+    font-size: 1.8rem;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.imgexp {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: white 0px 0px 10px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.imgexp:hover {
+    transform: scale(1.05);
+}
+
+/* --- GLOBAL HEADINGS & UTILITIES --- */
+.h111 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #b74b4b;
+    margin-bottom: 20px;
+}
+
+.scroll-hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+}
+
+.scroll-show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #0d0d0d;
+    color: #f2f2f2;
+    text-align: center;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer p::selection {
+    background: #ff1a1a;
+    color: white;
+}
+
+/* --- MEDIA QUERIES (RESPONSIVE BREAKPOINT) --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .home {
+        padding-top: 160px;
+        text-align: center;
+    }
+
+    .h111 {
+        font-size: 2rem;
+    }
+}
