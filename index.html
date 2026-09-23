@@ -10,6 +10,7 @@
 </head>
 
 <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
     <header class="site-header">
         <div class="logo">
             <a href="#home">GR<span>.</span></a>
@@ -19,6 +20,7 @@
             <a href="#services">Services</a>
             <a href="#skills">Skills</a>
             <a href="#experience">Work</a>
+            <a href="#contact">Contact</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
             <span class="theme-icon">☼</span><span class="theme-label">Light</span>
@@ -28,31 +30,41 @@
     <main>
     <section class="home scroll-hidden" id="home">
         <div class="home-content">
-            <p class="eyebrow">Available for freelance work <span class="status-dot"></span></p>
             <h1>I build digital<br><em>experiences</em> that matter.</h1>
-            <p class="scroll-hidden">
+            <p class="intro scroll-hidden">
                 Halo, saya Gilang Ramadhan — frontend developer yang mengubah ide menjadi website yang cepat, responsif, dan menyenangkan untuk digunakan.
             </p>
-            <a href="#experience" class="btn scroll-hidden">See my work <span>↓</span></a>
+            <div class="hero-actions scroll-hidden">
+                <a href="#experience" class="btn">See my work <span>↘</span></a>
+                <a href="#services" class="text-link">What I do <span>↓</span></a>
+            </div>
         </div>
-        <div class="home-img scroll-hidden">
+        <div class="home-img scroll-hidden" data-parallax="0.12">
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+            <div class="hero-index">01 <span>/ 04</span></div>
+            <div class="floating-chip chip-top" data-float="18">UI / UX</div>
+            <div class="floating-chip chip-bottom" data-float="-14">CODE + MOTION</div>
             <img src="gilang1.jpeg" alt="Gilang Ramadhan">
             <div class="image-caption"><strong>Gilang Ramadhan</strong><span>Based in Indonesia · 2025</span></div>
         </div>
     </section>
 
+    <div class="ticker" aria-label="Specialities">
+        <div class="ticker-track"><span>Creative development</span><i>✳</i><span>Interaction design</span><i>✳</i><span>Digital experiences</span><i>✳</i><span>Creative development</span><i>✳</i><span>Interaction design</span><i>✳</i></div>
+    </div>
+
     <section class="service section" id="services">
         <div class="section-heading scroll-hidden"><p class="eyebrow">What I do</p><h2>From idea to<br><em>interface.</em></h2></div>
         <div class="service-content scroll-hidden">
-            <div class="service-item scroll-hidden">
+            <div class="service-item scroll-hidden" data-tilt>
                 <span class="card-number">01</span><h3>Figma to code</h3>
                 <p>Transforming Figma designs into functional and responsive websites.</p>
             </div>
-            <div class="service-item scroll-hidden">
+            <div class="service-item scroll-hidden" data-tilt>
                 <span class="card-number">02</span><h3>Responsive builds</h3>
                 <p>Creating websites that are both responsive and performant across all devices.</p>
             </div>
-            <div class="service-item scroll-hidden">
+            <div class="service-item scroll-hidden" data-tilt>
                 <span class="card-number">03</span><h3>API integration</h3>
                 <p>Integrating third-party APIs to enhance website functionality and provide seamless user experiences.</p>
             </div>
@@ -62,17 +74,17 @@
     <section class="skills section" id="skills">
         <div class="section-heading centered scroll-hidden"><p class="eyebrow">My toolkit</p><h2>Tools I use to<br><em>make things work.</em></h2></div>
         <div class="skills-content scroll-hidden">
-            <div class="skill-item scroll-hidden">
+            <div class="skill-item scroll-hidden" data-tilt>
                 <img src="html logo.png" alt="HTML">
                 <h3 class="skill-text">HTML</h3>
                 <p>I have experience in creating semantic and accessible HTML structures.</p>
             </div>
-            <div class="skill-item scroll-hidden">
+            <div class="skill-item scroll-hidden" data-tilt>
                 <img src="css.logo.png" alt="CSS">
                 <h3 class="skill-text">CSS</h3>
                 <p>I have experience in creating responsive and visually appealing CSS styles.</p>
             </div>
-            <div class="skill-item scroll-hidden">
+            <div class="skill-item scroll-hidden" data-tilt>
                 <img src="js.logo.png" alt="JS">
                 <h3 class="skill-text">JavaScript</h3>
                 <p>I have basic knowledge of JavaScript and its applications in web development.</p>
@@ -82,27 +94,47 @@
     <section class="experience section" id="experience">
         <div class="section-heading scroll-hidden"><p class="eyebrow">Selected work</p><h2>A few things<br><em>I’ve made.</em></h2></div>
         <div class="experience-content scroll-hidden">
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="CanvasJS.png" data-title="CanvasJS">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="CanvasJS.png" data-title="CanvasJS" data-tilt>
                 <img class="imgexp" src="CanvasJS.png" alt="CanvasJS project preview">
                 <h3>CanvasJS <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="FlappyBird.png" data-title="FlappyBird">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="FlappyBird.png" data-title="FlappyBird" data-tilt>
                 <img class="imgexp" src="FlappyBird.png" alt="FlappyBird project preview">
                 <h3>FlappyBird <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="piano.png" data-title="Piano Web">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="piano.png" data-title="Piano Web" data-tilt>
                 <img class="imgexp" src="piano.png" alt="Piano Web project preview">
                 <h3>Piano Web <span>↗</span></h3>
             </div>
-              <div class="experience-item portrait scroll-hidden" role="button" tabindex="0" data-image="health.jpeg" data-title="Health Hub">
+              <div class="experience-item portrait scroll-hidden" role="button" tabindex="0" data-image="health.jpeg" data-title="Health Hub" data-tilt>
                 <img class="imgexp" src="health.jpeg" alt="Health Hub project preview">
                 <h3>Health Hub <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="blockblast.jpg" data-title="Block Blast clone">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="blockblast.jpg" data-title="Block Blast clone" data-tilt>
                 <img class="imgexp" src="blockblast.jpg" alt="Block Blast project preview">
                 <h3>Block Blast clone <span>↗</span></h3>
             </div>
         </div> </section>
+
+    <section class="contact section" id="contact">
+        <div class="contact-intro scroll-hidden">
+            <p class="eyebrow">Have a project in mind?</p>
+            <h2>Let’s make<br><em>something real.</em></h2>
+            <p class="contact-copy">Tell me what you’re building, what’s getting in the way, or simply say hello. I usually reply within 1–2 business days.</p>
+            <div class="contact-links">
+                <a href="mailto:hello@gilangramadhan.dev">hello@gilangramadhan.dev <span>↗</span></a>
+                <a href="#experience">View selected work <span>↗</span></a>
+            </div>
+        </div>
+        <form class="contact-form scroll-hidden" data-contact-form>
+            <div class="form-row">
+                <label>Name<input required name="name" autocomplete="name" placeholder="Your name"></label>
+                <label>Email<input required type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+            </div>
+            <label>What are we making?<textarea required name="message" rows="5" placeholder="A short note about your project..."></textarea></label>
+            <div class="form-footer"><button class="btn" type="submit">Prepare email <span>↗</span></button><span class="form-status" role="status" aria-live="polite"></span></div>
+        </form>
+    </section>
 
     </main>
     <footer class="footer">

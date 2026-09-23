@@ -20,13 +20,74 @@ themeToggle.addEventListener('click', () => {
   setTheme(nextTheme);
 });
 
+// Small, pointer-driven depth cues make cards feel tactile without adding a library.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tiltItems = document.querySelectorAll('[data-tilt]');
+if (!reduceMotion && window.matchMedia('(hover: hover)').matches) {
+  tiltItems.forEach((item) => {
+    item.addEventListener('pointermove', (event) => {
+      const bounds = item.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width;
+      const y = (event.clientY - bounds.top) / bounds.height;
+      const tiltX = (0.5 - y) * 8;
+      const tiltY = (x - 0.5) * 8;
+      item.style.transform = `perspective(900px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translateY(-6px)`;
+      item.style.setProperty('--spot-x', `${x * 100}%`);
+      item.style.setProperty('--spot-y', `${y * 100}%`);
+    });
+    item.addEventListener('pointerleave', () => { item.style.transform = ''; });
+  });
+}
+
+const cursorGlow = document.querySelector('.cursor-glow');
+if (cursorGlow && !reduceMotion && window.matchMedia('(hover: hover)').matches) {
+  window.addEventListener('pointermove', (event) => {
+    cursorGlow.style.left = `${event.clientX}px`;
+    cursorGlow.style.top = `${event.clientY}px`;
+    document.body.style.setProperty('--mouse-x', `${event.clientX}px`);
+    document.body.style.setProperty('--mouse-y', `${event.clientY}px`);
+  }, { passive: true });
+}
+
+const heroImage = document.querySelector('.home-img');
+if (heroImage && !reduceMotion) {
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(() => {
+      const offset = Math.min(window.scrollY * 0.16, 110);
+      heroImage.style.setProperty('--parallax-y', `${offset}px`);
+      heroImage.querySelectorAll('[data-float]').forEach((item) => {
+        const factor = Number(item.dataset.float) || 0;
+        item.style.translate = `0 ${Math.min(window.scrollY * factor / 100, factor > 0 ? 28 : -22)}px`;
+      });
+      ticking = false;
+    });
+  }, { passive: true });
+}
+
+const contactForm = document.querySelector('[data-contact-form]');
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const data = new FormData(contactForm);
+    const subject = encodeURIComponent(`Project enquiry from ${data.get('name')}`);
+    const body = encodeURIComponent(`${data.get('message')}\n\nReply to: ${data.get('email')}`);
+    window.location.href = `mailto:hello@gilangramadhan.dev?subject=${subject}&body=${body}`;
+    contactForm.querySelector('.form-status').textContent = 'Opening your email app…';
+  });
+}
+
 const projectCards = document.querySelectorAll('.experience-item[data-image]');
 const projectModal = document.querySelector('.project-modal');
 const modalImage = document.querySelector('.modal-image');
 const modalTitle = document.querySelector('.modal-title');
 const modalClose = document.querySelector('.modal-close');
+let lastFocusedElement = null;
 
 function openProject(card) {
+  lastFocusedElement = document.activeElement;
   modalImage.src = card.dataset.image;
   modalImage.alt = `${card.dataset.title} project preview`;
   modalTitle.textContent = card.dataset.title;
@@ -40,6 +101,7 @@ function closeProject() {
   projectModal.classList.remove('is-open');
   projectModal.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
+  if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') lastFocusedElement.focus();
 }
 
 projectCards.forEach((card) => {
