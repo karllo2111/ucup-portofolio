@@ -4,98 +4,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gilang Ramadhan Profile</title>
+    <meta name="description" content="Portfolio of Gilang Ramadhan, a frontend developer from Indonesia.">
+    <title>Gilang Ramadhan — Frontend Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
+    <header class="site-header">
         <div class="logo">
-            <a href="https://www.instagram.com/grmdn_27" target="_blank">Langssss</a>
+            <a href="#home">GR<span>.</span></a>
         </div>
         <nav>
-            <a href="#">Home</a>
-            <a href="#s">Service</a>
-            <a href="#ss">Skills</a>
-            <a href="#sss">Experience</a>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Work</a>
         </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+            <span class="theme-icon">☼</span><span class="theme-label">Light</span>
+        </button>
     </header>
 
-    <section class="home scroll-hidden">
+    <main>
+    <section class="home scroll-hidden" id="home">
         <div class="home-content">
-            <h1 class="animated">Im A <span></span></h1>
+            <p class="eyebrow">Available for freelance work <span class="status-dot"></span></p>
+            <h1>I build digital<br><em>experiences</em> that matter.</h1>
             <p class="scroll-hidden">
-                Halo, saya Gilang Ramadhan. Saya seorang frontend developer yang bersemangat untuk menciptakan pengalaman digital yang menarik dan fungsional. Dengan keahlian dalam HTML, CSS, JavaScript, saya siap membantu mewujudkan ide-ide kreatif Anda menjadi kenyataan.
+                Halo, saya Gilang Ramadhan — frontend developer yang mengubah ide menjadi website yang cepat, responsif, dan menyenangkan untuk digunakan.
             </p>
-            <a href="https://wa.me/6281299608214" class="btn scroll-hidden" target="_blank">Contact Me</a>
+            <a href="#experience" class="btn scroll-hidden">See my work <span>↓</span></a>
         </div>
         <div class="home-img scroll-hidden">
             <img src="gilang1.jpeg" alt="Gilang Ramadhan">
+            <div class="image-caption"><strong>Gilang Ramadhan</strong><span>Based in Indonesia · 2025</span></div>
         </div>
     </section>
 
-    <section class="service" id="s">
-        <h1 class="h111 scroll-hidden">My Services</h1>
+    <section class="service section" id="services">
+        <div class="section-heading scroll-hidden"><p class="eyebrow">What I do</p><h2>From idea to<br><em>interface.</em></h2></div>
         <div class="service-content scroll-hidden">
             <div class="service-item scroll-hidden">
-                <h2>Figma To Code Implementation</h2>
+                <span class="card-number">01</span><h3>Figma to code</h3>
                 <p>Transforming Figma designs into functional and responsive websites.</p>
             </div>
             <div class="service-item scroll-hidden">
-                <h2>Responsive and high performance websites</h2>
+                <span class="card-number">02</span><h3>Responsive builds</h3>
                 <p>Creating websites that are both responsive and performant across all devices.</p>
             </div>
             <div class="service-item scroll-hidden">
-                <h2>Api Integration</h2>
+                <span class="card-number">03</span><h3>API integration</h3>
                 <p>Integrating third-party APIs to enhance website functionality and provide seamless user experiences.</p>
             </div>
         </div>
     </section>
 
-    <section class="skills" id="ss">
-        <h1 class="h111 scroll-hidden">My Skills</h1>
+    <section class="skills section" id="skills">
+        <div class="section-heading centered scroll-hidden"><p class="eyebrow">My toolkit</p><h2>Tools I use to<br><em>make things work.</em></h2></div>
         <div class="skills-content scroll-hidden">
             <div class="skill-item scroll-hidden">
                 <img src="html logo.png" alt="HTML">
-                <h2 class="skill-text">HTML</h2>
+                <h3 class="skill-text">HTML</h3>
                 <p>I have experience in creating semantic and accessible HTML structures.</p>
             </div>
             <div class="skill-item scroll-hidden">
                 <img src="css.logo.png" alt="CSS">
-                <h2 class="skill-text">CSS</h2>
+                <h3 class="skill-text">CSS</h3>
                 <p>I have experience in creating responsive and visually appealing CSS styles.</p>
             </div>
             <div class="skill-item scroll-hidden">
                 <img src="js.logo.png" alt="JS">
-                <h2 class="skill-text">JavaScript</h2>
+                <h3 class="skill-text">JavaScript</h3>
                 <p>I have basic knowledge of JavaScript and its applications in web development.</p>
             </div>
         </div> </section>
 
-    <section class="experience" id="sss">
-        <h1 class="h111 scroll-hidden">My Experience</h1>
+    <section class="experience section" id="experience">
+        <div class="section-heading scroll-hidden"><p class="eyebrow">Selected work</p><h2>A few things<br><em>I’ve made.</em></h2></div>
         <div class="experience-content scroll-hidden">
-            <div class="experience-item scroll-hidden">
-                <img class="imgexp" src="CanvasJS.png" alt="">
-                <h2>CanvasJS</h2>
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="CanvasJS.png" data-title="CanvasJS">
+                <img class="imgexp" src="CanvasJS.png" alt="CanvasJS project preview">
+                <h3>CanvasJS <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden">
-                <img class="imgexp" src="FlappyBird.png" alt="">
-                <h2>FlappyBird</h2>
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="FlappyBird.png" data-title="FlappyBird">
+                <img class="imgexp" src="FlappyBird.png" alt="FlappyBird project preview">
+                <h3>FlappyBird <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden">
-                <img class="imgexp" src="piano.png" alt="">
-                <h2>Piano Web</h2>
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="piano.png" data-title="Piano Web">
+                <img class="imgexp" src="piano.png" alt="Piano Web project preview">
+                <h3>Piano Web <span>↗</span></h3>
             </div>
-              <div class="experience-item scroll-hidden">
-                <img class="imgexp" src="health.jpeg" alt="">
-                <h2>Health Hub</h2>
+              <div class="experience-item portrait scroll-hidden" role="button" tabindex="0" data-image="health.jpeg" data-title="Health Hub">
+                <img class="imgexp" src="health.jpeg" alt="Health Hub project preview">
+                <h3>Health Hub <span>↗</span></h3>
+            </div>
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="blockblast.jpg" data-title="Block Blast clone">
+                <img class="imgexp" src="blockblast.jpg" alt="Block Blast project preview">
+                <h3>Block Blast clone <span>↗</span></h3>
             </div>
         </div> </section>
 
+    </main>
     <footer class="footer">
-        <p>© 2025 Gilang Ramadhan Profile. All Rights Reserved.</p>
+        <p>© 2025 Gilang Ramadhan <span>•</span> Built with intention.</p>
     </footer>
+
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" type="button" aria-label="Close project preview">×</button>
+            <img class="modal-image" src="" alt="">
+            <p class="modal-title" id="modal-title"></p>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
