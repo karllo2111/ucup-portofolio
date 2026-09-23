@@ -64,6 +64,11 @@ h1 em, h2 em { color:var(--warm); font-style:normal; }
 .skill-item { min-height:285px; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; }
 .skill-item img { width:72px; height:72px; object-fit:contain; margin-bottom:20px; }
 .skill-text { color:var(--text); margin:0 0 12px; font-size:1.15rem; }
+.skills-group-title { max-width:1280px; margin:64px auto -36px; color:var(--accent); font:12px 'DM Mono',monospace; letter-spacing:.12em; text-transform:uppercase; }
+.tools-title { margin-top:78px; }
+.tools-content { margin-top:64px; }
+.tool-item { min-height:240px; }
+.tool-badge { display:grid; place-items:center; width:72px; height:72px; margin-bottom:20px; border:1px solid var(--accent); color:var(--accent); font:700 15px 'DM Mono',monospace; letter-spacing:-.08em; }
 .experience-content { display:grid; grid-template-columns:repeat(12,1fr); gap:22px; margin-top:64px; }
 .experience-item { position:relative; grid-column:span 4; background:radial-gradient(circle at var(--spot-x,50%) var(--spot-y,50%), color-mix(in srgb,var(--accent) 7%,var(--surface)), var(--surface) 38%); padding:12px; border:1px solid var(--line); transition:transform .25s,border-color .25s,box-shadow .25s; transform-style:preserve-3d; }
 .experience-item:nth-child(4), .experience-item:nth-child(5) { grid-column:span 4; }
@@ -113,7 +118,7 @@ h1 em, h2 em { color:var(--warm); font-style:normal; }
 @media (max-width:760px) {
   .site-header { height:68px; padding:0 5vw; gap:16px; } .header-meta, .header-contact { display:none; } nav { margin-left:auto; gap:14px; } nav a { font-size:.68rem; } .theme-toggle { padding:8px; } .theme-label { display:none; }
   .home { display:flex; flex-direction:column; align-items:stretch; gap:58px; padding:130px 7vw 80px; } h1 { font-size:clamp(3rem,14vw,5rem); } .home-img { width:78%; align-self:flex-end; } .hero-index { left:-18px; } .chip-top { right:-11%; } .chip-bottom { left:-12%; } .ticker { margin-top:-8px; }
-  .section { padding:90px 7vw; } .service-content, .skills-content { grid-template-columns:1fr; margin-top:42px; } .service-item, .skill-item { min-height:210px; } .skills { padding-left:7vw; padding-right:7vw; }
+  .section { padding:90px 7vw; } .service-content, .skills-content { grid-template-columns:1fr; margin-top:42px; } .service-item, .skill-item { min-height:210px; } .skills { padding-left:7vw; padding-right:7vw; } .skills-group-title { margin:42px 0 -18px; } .tools-title { margin-top:58px; }
   .experience-content { display:flex; flex-direction:column; margin-top:42px; } .experience-item, .experience-item:nth-child(4), .experience-item:nth-child(5) { width:100%; } .imgexp, .experience-item.portrait .imgexp { height:260px; }
   .contact { display:block; padding:95px 7vw; } .contact-form { margin-top:48px; padding:24px 20px; } .form-row { grid-template-columns:1fr; gap:0; } .contact h2 { font-size:clamp(3rem,15vw,5rem); }
 }
