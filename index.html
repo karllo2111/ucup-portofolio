@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Gilang Ramadhan, a frontend developer from Indonesia.">
-    <title>Gilang Ramadhan — Frontend Developer</title>
+    <meta name="description" content="Portofolio Gilang Ramadhan, pengembang frontend dari Indonesia.">
+    <title>Gilang Ramadhan — Pengembang Frontend</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -15,156 +15,167 @@
         <div class="logo">
             <a href="#home">GR<span>.</span></a>
         </div>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Work</a>
-            <a href="#contact">Contact</a>
+        <nav aria-label="Navigasi utama" data-i18n-aria="nav.label">
+            <a href="#home" data-i18n="nav.home">Beranda</a>
+            <a href="#services" data-i18n="nav.services">Layanan</a>
+            <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+            <a href="#experience" data-i18n="nav.work">Karya</a>
+            <a href="#contact" data-i18n="nav.contact">Kontak</a>
         </nav>
-        <button class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
-            <span class="theme-icon">☼</span><span class="theme-label">Light</span>
-        </button>
+        <div class="header-controls">
+            <label class="language-picker" for="language-select">
+                <span class="language-icon" aria-hidden="true">文</span>
+                <span class="sr-only" data-i18n="language.label">Pilih bahasa</span>
+                <select id="language-select" aria-label="Pilih bahasa" data-i18n-aria="language.label">
+                    <option value="id">Indonesia</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </label>
+            <button class="theme-toggle" type="button" aria-label="Ganti ke mode terang" aria-pressed="false">
+                <span class="theme-icon">☼</span><span class="theme-label">Terang</span>
+            </button>
+        </div>
     </header>
 
     <main>
     <section class="home scroll-hidden" id="home">
         <div class="home-content">
-            <h1>I build digital<br><em>experiences</em> that matter.</h1>
+            <h1 data-i18n-html="hero.title">Saya membuat<br><em>pengalaman digital</em> yang berarti.</h1>
             <p class="intro scroll-hidden">
-                Halo, saya Gilang Ramadhan — frontend developer yang mengubah ide menjadi website yang cepat, responsif, dan menyenangkan untuk digunakan.
+                <span data-i18n="hero.intro">Halo, saya Gilang Ramadhan — frontend developer yang mengubah ide menjadi website yang cepat, responsif, dan menyenangkan untuk digunakan.</span>
             </p>
             <div class="hero-actions scroll-hidden">
-                <a href="#experience" class="btn">See my work <span>↘</span></a>
-                <a href="#services" class="text-link">What I do <span>↓</span></a>
+                <a href="#experience" class="btn"><span data-i18n="hero.work">Lihat karya saya</span> <span>↘</span></a>
+                <a href="#services" class="text-link"><span data-i18n="hero.services">Yang saya kerjakan</span> <span>↓</span></a>
             </div>
         </div>
         <div class="home-img scroll-hidden" data-parallax="0.12">
             <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
             <div class="hero-index">01 <span>/ 04</span></div>
-            <div class="floating-chip chip-top" data-float="18">FRONTEND CODE</div>
-            <div class="floating-chip chip-bottom" data-float="-14">CODE + LOGIC</div>
+            <div class="floating-chip chip-top" data-float="18" data-i18n="hero.chipCode">KODE FRONTEND</div>
+            <div class="floating-chip chip-bottom" data-float="-14" data-i18n="hero.chipLogic">KODE + LOGIKA</div>
             <img src="gilang1.jpeg" alt="Gilang Ramadhan">
-            <div class="image-caption"><strong>Gilang Ramadhan</strong><span>Based in Indonesia · 2025</span></div>
+            <div class="image-caption"><strong>Gilang Ramadhan</strong><span data-i18n="hero.location">Berbasis di Indonesia · 2025</span></div>
         </div>
     </section>
 
-    <div class="ticker" aria-label="Specialities">
-        <div class="ticker-track"><span>Frontend development</span><i>✳</i><span>Responsive websites</span><i>✳</i><span>JavaScript projects</span><i>✳</i><span>Frontend development</span><i>✳</i><span>Responsive websites</span><i>✳</i></div>
+    <div class="ticker" aria-label="Keahlian" data-i18n-aria="ticker.label">
+        <div class="ticker-track"><span data-i18n="ticker.frontend">Pengembangan frontend</span><i>✳</i><span data-i18n="ticker.responsive">Website responsif</span><i>✳</i><span data-i18n="ticker.javascript">Proyek JavaScript</span><i>✳</i><span data-i18n="ticker.frontend">Pengembangan frontend</span><i>✳</i><span data-i18n="ticker.responsive">Website responsif</span><i>✳</i></div>
     </div>
 
     <section class="service section" id="services">
-        <div class="section-heading scroll-hidden"><p class="eyebrow">What I do</p><h2>Turning code into<br><em>websites.</em></h2></div>
+        <div class="section-heading scroll-hidden"><p class="eyebrow" data-i18n="services.eyebrow">Yang saya kerjakan</p><h2 data-i18n-html="services.title">Mengubah kode menjadi<br><em>website.</em></h2></div>
         <div class="service-content scroll-hidden">
             <div class="service-item scroll-hidden" data-tilt>
-                <span class="card-number">01</span><h3>Frontend development</h3>
-                <p>Building functional and responsive websites with clean, maintainable code.</p>
+                <span class="card-number">01</span><h3 data-i18n="services.frontend.title">Pengembangan frontend</h3>
+                <p data-i18n="services.frontend.copy">Membangun website fungsional dan responsif dengan kode yang bersih serta mudah dirawat.</p>
             </div>
             <div class="service-item scroll-hidden" data-tilt>
-                <span class="card-number">02</span><h3>Responsive builds</h3>
-                <p>Creating websites that are both responsive and performant across all devices.</p>
+                <span class="card-number">02</span><h3 data-i18n="services.responsive.title">Website responsif</h3>
+                <p data-i18n="services.responsive.copy">Membuat website yang responsif dan memiliki performa baik di berbagai perangkat.</p>
             </div>
             <div class="service-item scroll-hidden" data-tilt>
-                <span class="card-number">03</span><h3>API integration</h3>
-                <p>Integrating third-party APIs to add useful functionality to web projects.</p>
+                <span class="card-number">03</span><h3 data-i18n="services.api.title">Integrasi API</h3>
+                <p data-i18n="services.api.copy">Mengintegrasikan API pihak ketiga untuk menambahkan fungsi yang berguna ke proyek web.</p>
             </div>
         </div>
     </section>
 
     <section class="skills section" id="skills">
-        <div class="section-heading centered scroll-hidden"><p class="eyebrow">My skills</p><h2>Tech stack &amp;<br><em>tools.</em></h2></div>
-        <h3 class="skills-group-title scroll-hidden">Tech Stack</h3>
+        <div class="section-heading centered scroll-hidden"><p class="eyebrow" data-i18n="skills.eyebrow">Keahlian saya</p><h2 data-i18n-html="skills.title">Teknologi &amp;<br><em>alat.</em></h2></div>
+        <h3 class="skills-group-title scroll-hidden" data-i18n="skills.stack">Teknologi</h3>
         <div class="skills-content tech-stack-content scroll-hidden">
             <div class="skill-item scroll-hidden" data-tilt>
                 <img src="html logo.png" alt="HTML">
                 <h3 class="skill-text">HTML</h3>
-                <p>I have experience in creating semantic and accessible HTML structures.</p>
+                <p data-i18n="skills.html">Saya berpengalaman membuat struktur HTML yang semantik dan mudah diakses.</p>
             </div>
             <div class="skill-item scroll-hidden" data-tilt>
                 <img src="css.logo.png" alt="CSS">
                 <h3 class="skill-text">CSS</h3>
-                <p>I have experience in creating responsive and well-structured CSS styles.</p>
+                <p data-i18n="skills.css">Saya berpengalaman membuat gaya CSS yang responsif dan terstruktur.</p>
             </div>
             <div class="skill-item scroll-hidden" data-tilt>
                 <img src="js.logo.png" alt="JS">
                 <h3 class="skill-text">JavaScript</h3>
-                <p>I have basic knowledge of JavaScript and its applications in web development.</p>
+                <p data-i18n="skills.js">Saya memiliki pengetahuan dasar JavaScript dan penerapannya dalam pengembangan web.</p>
             </div>
         </div>
-        <h3 class="skills-group-title tools-title scroll-hidden">Tools</h3>
+        <h3 class="skills-group-title tools-title scroll-hidden" data-i18n="skills.tools">Alat</h3>
         <div class="skills-content tools-content scroll-hidden">
             <div class="skill-item tool-item scroll-hidden" data-tilt>
                 <div class="tool-badge">VS</div>
                 <h3 class="skill-text">VS Code</h3>
-                <p>My code editor for building and managing web projects.</p>
+                <p data-i18n="skills.vscode">Editor kode saya untuk membangun dan mengelola proyek web.</p>
             </div>
             <div class="skill-item tool-item scroll-hidden" data-tilt>
                 <div class="tool-badge">GH</div>
                 <h3 class="skill-text">Git &amp; GitHub</h3>
-                <p>For version control, backups, and keeping project changes organized.</p>
+                <p data-i18n="skills.git">Untuk version control, cadangan, dan menjaga perubahan proyek tetap teratur.</p>
             </div>
             <div class="skill-item tool-item scroll-hidden" data-tilt>
                 <div class="tool-badge">WEB</div>
                 <h3 class="skill-text">Browser DevTools</h3>
-                <p>For testing, debugging, and checking responsive layouts.</p>
+                <p data-i18n="skills.browser">Untuk menguji, melakukan debug, dan memeriksa tampilan responsif.</p>
             </div>
         </div>
     </section>
 
     <section class="experience section" id="experience">
-        <div class="section-heading scroll-hidden"><p class="eyebrow">Selected work</p><h2>A few things<br><em>I’ve made.</em></h2></div>
+        <div class="section-heading scroll-hidden"><p class="eyebrow" data-i18n="work.eyebrow">Karya pilihan</p><h2 data-i18n-html="work.title">Beberapa hal yang<br><em>saya buat.</em></h2></div>
         <div class="experience-content scroll-hidden">
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="CanvasJS.png" data-title="CanvasJS" data-tilt>
-                <img class="imgexp" src="CanvasJS.png" alt="CanvasJS project preview">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="CanvasJS.png" data-title="CanvasJS" data-tilt data-view-project="LIHAT PROYEK ↗">
+                <img class="imgexp" src="CanvasJS.png" alt="Pratinjau proyek CanvasJS">
                 <h3>CanvasJS <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="FlappyBird.png" data-title="FlappyBird" data-tilt>
-                <img class="imgexp" src="FlappyBird.png" alt="FlappyBird project preview">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="FlappyBird.png" data-title="FlappyBird" data-view-project="LIHAT PROYEK ↗" data-tilt>
+                <img class="imgexp" src="FlappyBird.png" alt="Pratinjau proyek FlappyBird">
                 <h3>FlappyBird <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="piano.png" data-title="Piano Web" data-tilt>
-                <img class="imgexp" src="piano.png" alt="Piano Web project preview">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="piano.png" data-title="Piano Web" data-view-project="LIHAT PROYEK ↗" data-tilt>
+                <img class="imgexp" src="piano.png" alt="Pratinjau proyek Piano Web">
                 <h3>Piano Web <span>↗</span></h3>
             </div>
-              <div class="experience-item portrait scroll-hidden" role="button" tabindex="0" data-image="health.jpeg" data-title="Health Hub" data-tilt>
-                <img class="imgexp" src="health.jpeg" alt="Health Hub project preview">
+              <div class="experience-item portrait scroll-hidden" role="button" tabindex="0" data-image="health.jpeg" data-title="Health Hub" data-view-project="LIHAT PROYEK ↗" data-tilt>
+                <img class="imgexp" src="health.jpeg" alt="Pratinjau proyek Health Hub">
                 <h3>Health Hub <span>↗</span></h3>
             </div>
-            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="blockblast.jpg" data-title="Block Blast clone" data-tilt>
-                <img class="imgexp" src="blockblast.jpg" alt="Block Blast project preview">
+            <div class="experience-item scroll-hidden" role="button" tabindex="0" data-image="blockblast.jpg" data-title="Block Blast clone" data-view-project="LIHAT PROYEK ↗" data-tilt>
+                <img class="imgexp" src="blockblast.jpg" alt="Pratinjau proyek Block Blast">
                 <h3>Block Blast clone <span>↗</span></h3>
             </div>
         </div> </section>
 
     <section class="contact section" id="contact">
         <div class="contact-intro scroll-hidden">
-            <p class="eyebrow">Have a project in mind?</p>
-            <h2>Let’s make<br><em>something real.</em></h2>
-            <p class="contact-copy">Tell me what you’re building, what’s getting in the way, or simply say hello. I usually reply within 1–2 business days.</p>
+            <p class="eyebrow" data-i18n="contact.eyebrow">Punya proyek dalam pikiran?</p>
+            <h2 data-i18n-html="contact.title">Mari membuat<br><em>sesuatu yang nyata.</em></h2>
+            <p class="contact-copy" data-i18n="contact.copy">Ceritakan apa yang sedang kamu bangun, kendala yang kamu hadapi, atau sekadar menyapa. Saya biasanya membalas dalam 1–2 hari kerja.</p>
             <div class="contact-links">
                 <a href="mailto:hello@gilangramadhan.dev">hello@gilangramadhan.dev <span>↗</span></a>
-                <a href="#experience">View selected work <span>↗</span></a>
+                <a href="#experience"><span data-i18n="contact.work">Lihat karya pilihan</span> <span>↗</span></a>
             </div>
         </div>
         <form class="contact-form scroll-hidden" data-contact-form>
             <div class="form-row">
-                <label>Name<input required name="name" autocomplete="name" placeholder="Your name"></label>
-                <label>Email<input required type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+                <label><span data-i18n="form.name">Nama</span><input required name="name" autocomplete="name" placeholder="Nama kamu" data-i18n-placeholder="form.namePlaceholder"></label>
+                <label><span data-i18n="form.email">Email</span><input required type="email" name="email" autocomplete="email" placeholder="kamu@contoh.com" data-i18n-placeholder="form.emailPlaceholder"></label>
             </div>
-            <label>What are we making?<textarea required name="message" rows="5" placeholder="A short note about your project..."></textarea></label>
-            <div class="form-footer"><button class="btn" type="submit">Prepare email <span>↗</span></button><span class="form-status" role="status" aria-live="polite"></span></div>
+            <label><span data-i18n="form.message">Apa yang akan kita buat?</span><textarea required name="message" rows="5" placeholder="Ceritakan singkat tentang proyekmu..." data-i18n-placeholder="form.messagePlaceholder"></textarea></label>
+            <div class="form-footer"><button class="btn" type="submit"><span data-i18n="form.submit">Siapkan email</span> <span>↗</span></button><span class="form-status" role="status" aria-live="polite"></span></div>
         </form>
     </section>
 
     </main>
     <footer class="footer">
-        <p>© 2025 Gilang Ramadhan <span>•</span> Built with intention.</p>
+        <p>© 2025 Gilang Ramadhan <span>•</span> <span data-i18n="footer">Dibuat dengan penuh perhatian.</span></p>
     </footer>
 
     <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
         <div class="modal-backdrop"></div>
         <div class="modal-content">
-            <button class="modal-close" type="button" aria-label="Close project preview">×</button>
+            <button class="modal-close" type="button" aria-label="Tutup pratinjau proyek" data-i18n-aria="modal.close">×</button>
             <img class="modal-image" src="" alt="">
             <p class="modal-title" id="modal-title"></p>
         </div>
